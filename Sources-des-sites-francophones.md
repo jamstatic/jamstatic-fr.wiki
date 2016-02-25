@@ -1,4 +1,3 @@
-## Sites d'auteurs francophones sous Jekyll
 
 * https://github.com/nhoizey/nicolas-hoizey.com
 * https://github.com/nicoespeon/nicoespeon.github.io
