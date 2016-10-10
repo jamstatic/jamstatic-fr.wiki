@@ -5,17 +5,18 @@ En anglais, on se reportera à la [documentation originale de John Gruber](http:
 
 
 ### Table des matières
-[Titres](#titres)
-[Emphase](#emphasis)
-[Listes](#listes)
-[Liens](#liens)
-[Images](#images)
-[Code et coloration syntaxique](#code)
-[Tableaux](#tableaux)
-[Citations](#citations)
-[HTML en ligne](#html)
-[Séparateur horizontal](#separateur)
-[Retours à la ligne](#retours)
+
+[Titres](#titres)  
+[Emphase](#emphasis)  
+[Listes](#listes)  
+[Liens](#liens)  
+[Images](#images)  
+[Code et coloration syntaxique](#code)  
+[Tableaux](#tableaux)  
+[Citations](#citations)  
+[HTML en ligne](#html)  
+[Séparateur horizontal](#separateur)  
+[Retours à la ligne](#retours)  
 
 <a name="titres"/>
 ## Titres
@@ -45,7 +46,7 @@ Le rendu est équivalent à l'utilisation des balises HTML `h1` à `h6` :
 
 Rien de plus simple, il vous suffit d'entourer le texte à mettre en emphase avec des signes `*` ou `_` :
 
-```
+```gfm
 L'emphase simple ou italique, se fait à l'aide d’*asterisques* ou de _traits de soulignement_.
 
 L'emphase forte ou mise en gras se fait à l'aide d’**astérisques** ou de __traits de soulignement__.
@@ -230,12 +231,12 @@ Insérons néanmoins une <b>balise</b>.
 ```
 
 
-<a name="tables"/>
-## Tables
+<a name="tableaux"/>
+## Tableeaux
 
 Les tableaux ne font pas partie de la spécification d'origine de Markdown, mais sont souvent supportés en GFM notamment. C'est un moyen simple d'ajouter des tableaux dans votre email en texte brut sans avoir recours à un copier-coller depuis une autre application.
 
-```markdown
+```gfm
 Les caractères `:` peuvent être utilisés pour aligner les colonnes.
 
 | Les tableaux  | C'est            | Cool  |
@@ -373,5 +374,5 @@ Cette ligne n'est séparée que par un seul retour à la ligne, c'est donc un re
 
 ---
 
-[Version originale de ce document en anglais](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
+[Version originale de ce document en anglais](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)  
 License: [CC-BY](https://creativecommons.org/licenses/by/3.0/)
