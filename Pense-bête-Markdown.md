@@ -1,5 +1,3 @@
-# Pense-bête pour Markdown
-
 Ce document montre quelques exemples de référence de la syntaxe Markdown, il devrait vous suffire pour commencer.
 Consultez ce [guide pour bien commencer avec Markdown](http://blog.wax-o.com/2014/04/tutoriel-un-guide-pour-bien-commencer-avec-markdown/) si vous voulez en savoir plus.
 
