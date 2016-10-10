@@ -92,10 +92,10 @@ Pour barrer du texte, on entoure le texte avec deux tildes ~~texte barré~~.
 
 1. Premier élément de liste ordonnée
 2. Autre élément
-⋅⋅* Sous-liste non ordonnée.
+  * Sous-liste non ordonnée 
 1. La valeur des chiffres n'a pas d'importance, c'est juste un nombre
-⋅⋅1. Sous-liste ordonnée
-4. Et encore un élément.
+  1. Sous-liste ordonnée
+4. Et encore un élément 
 
    Vous pouvez insérer des paragraphes correctement indentés dans des éléments de liste. Notez bien le saut de ligne au dessus et l'espace de début (il en faut au moins un, mais nous en utilisons trois ici pour en profiter pour aligner le texte brut en Markdown).
 
