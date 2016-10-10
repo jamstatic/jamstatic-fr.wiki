@@ -232,7 +232,7 @@ Insérons néanmoins une <b>balise</b>.
 
 
 <a name="tableaux"/>
-## Tableeaux
+## Tableaux
 
 Les tableaux ne font pas partie de la spécification d'origine de Markdown, mais sont souvent supportés en GFM notamment. C'est un moyen simple d'ajouter des tableaux dans votre email en texte brut sans avoir recours à un copier-coller depuis une autre application.
 
