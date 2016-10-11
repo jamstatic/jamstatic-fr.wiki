@@ -87,7 +87,6 @@ Pour barrer du texte, on entoure le texte avec deux tildes ~~texte barré~~.
 * Les listes non-ordonnées peuvent utiliser des astérisques
 - des signes moins
 + des signes plus
-. ou des points
 ```
 
 1. Premier élément de liste ordonnée
@@ -95,7 +94,7 @@ Pour barrer du texte, on entoure le texte avec deux tildes ~~texte barré~~.
   * Sous-liste non ordonnée 
 1. La valeur des chiffres n'a pas d'importance, c'est juste un nombre
   1. Sous-liste ordonnée
-4. Et encore un élément 
+4. Et encore un élément.
 
    Vous pouvez insérer des paragraphes correctement indentés dans des éléments de liste. Notez bien le saut de ligne au dessus et l'espace de début (il en faut au moins un, mais nous en utilisons trois ici pour en profiter pour aligner le texte brut en Markdown).
 
@@ -106,7 +105,6 @@ Pour barrer du texte, on entoure le texte avec deux tildes ~~texte barré~~.
 * Les listes non-ordonnées peuvent utiliser des astérisques
 - des signes moins
 + des signes plus
-. ou des points
 
 <a name="liens"/>
 ## Liens
@@ -122,7 +120,7 @@ Il y a deux manières de créer des liens.
 
 [Je suis une référence relative à un fichier](../blob/master/LICENSE)
 
-[Vous pouvvez utiliser des chiffres pour définir des liens de type référence][1]
+[Vous pouvez utiliser des chiffres pour définir des liens de type référence][1]
 
 Ou bien ne rien mettre pour utiliser le texte même comme lien [Lier le texte même].
 
@@ -153,7 +151,7 @@ Les URLs et les URLs entre chevrons seront automatiquement transformées en lien
 http://www.example.com ou <http://www.example.com> et parfois
 example.com.
 
-Encore un peu de texte pour montrer que les liens de références peuvent se trouver plus bas.
+Encore un peu de texte pour montrer que les liens de type référence peuvent se trouver plus bas.
 
 [texte de référence non sensible à la casse]: https://www.mozilla.org
 [1]: http://slashdot.org
@@ -189,7 +187,7 @@ au format référence :
 
 Les extraits de code sont supportés nativement en Markdown mais la coloration syntaxique elle ne l'est pas. Toutefois beaucoup de moteurs de rendu (celui de Github et d'autres) offrent un support de la coloration syntaxique. Les langages supportés et les noms de langage à utiliser varient cependant d'un moteur à l'autre.
 
-```markdown```markdown
+```markdown
 Le `code` en ligne est entouré par des `apostrophes inversées`.
 ```
 
@@ -322,7 +320,7 @@ Vous pouvez aussi insérer du code HTML dans votre Markdown, et ça devrait plut
 ## Séparateur horizontal
 
 ```
-Insérez trois occurences ou plus de ces caractères...
+Insérez trois occurrences ou plus de ces caractères...
 
 ---
 
@@ -337,7 +335,7 @@ ___
 Traits de soulignement
 ```
 
-Insérez trois occurences ou plus de ces caractères...
+Insérez trois occurrences ou plus de ces caractères...
 
 ---
 
