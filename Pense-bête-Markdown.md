@@ -7,7 +7,7 @@ En anglais, on se reportera à la [documentation originale de John Gruber](http:
 ### Table des matières
 
 [Titres](#titres)  
-[Emphase](#emphasis)  
+[Emphase](#emphase)  
 [Listes](#listes)  
 [Liens](#liens)  
 [Images](#images)  
