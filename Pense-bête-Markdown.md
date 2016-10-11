@@ -118,7 +118,7 @@ Il y a deux manières de créer des liens.
 
 [Je suis un lien de type référence][Texte de référence non sensible à la casse]
 
-[Je suis une référence relative à un fichier](../blob/master/LICENSE)
+[Je suis une référence relative à un fichier](../blob/source/LICENSE)
 
 [Vous pouvez utiliser des chiffres pour définir des liens de type référence][1]
 
@@ -141,7 +141,7 @@ Encore un peu de texte pour montrer que les liens de références peuvent se tro
 
 [Je suis un lien de type référence][Texte de référence non sensible à la casse]
 
-[Je suis une référence relative à un fichier](../blob/master/LICENSE)
+[Je suis une référence relative à un fichier](../blob/source/LICENSE)
 
 [Vous pouvvez utiliser des chiffres pour définir des liens de type référence][1]
 
