@@ -193,7 +193,7 @@ Le `code` en ligne est entouré par des `apostrophes inversées`.
 
 Le `code` en ligne est entouré par des `apostrophes inversées`.
 
-Les extraits de code sont soit entourées par des lignes avec trois apostrophes inversées <code>```</code>, soit identés avec quatre espaces. Il est recommandé de délimiter les blocs de code -- ils sont plus facilement identifiables et permettent de spécifier le langage à utiiser pour la coloration syntaxique.
+Les extraits de code sont soit entourées par des lignes avec trois apostrophes inversées <code>```</code>, soit indentés avec quatre espaces. Il est recommandé de délimiter les blocs de code -- ils sont plus facilement identifiables et permettent de spécifier le langage à utiliser pour la coloration syntaxique.
 
 <pre lang="no-highlight"><code>```javascript
 var s = "Coloration syntaxique en JavaScript";
@@ -291,7 +291,7 @@ Interruption de la citation.
 
 Interruption de la citation.
 
-> Ceci est une très longue ligne de texte qui sera affichée correctement lorsqu'elle reviendra à la ligne. Continuons d'écrire pour être sur que ce soit assez long pour que le texte revienne à la ligne pour tout le monde. Ha et vous pouvez *insérer* de la syntaxe **Markdown**  dans une citation.
+> Ceci est une très longue ligne de texte qui sera affichée correctement lorsqu'elle reviendra à la ligne. Continuons d'écrire pour être sur que ce soit assez long pour que le texte revienne à la ligne pour tout le monde. Ah et vous pouvez *insérer* de la syntaxe **Markdown**  dans une citation.
 
 <a name="html"/>
 ## Insertion de HTML
