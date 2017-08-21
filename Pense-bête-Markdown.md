@@ -101,7 +101,6 @@ Pour barrer du texte, on entoure le texte avec deux tildes ~~texte barré~~.
 - des signes moins
 + des signes plus
 
-<a name="liens"/>
 ## Liens
 
 Il y a deux manières de créer des liens.
