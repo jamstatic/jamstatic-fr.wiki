@@ -3,7 +3,6 @@ Consultez ce [guide pour bien commencer avec Markdown](http://blog.wax-o.com/201
 
 En anglais, on se reportera à la [documentation originale de John Gruber](http://daringfireball.net/projects/markdown/) et à la page d'information sur l'extension à la syntaxe [Markdown façon GitHub(GFM en abrégé)](http://github.github.com/github-flavored-markdown/) mais qui n'est pas supportée partout.
 
-
 ### Table des matières
 
 [Titres](#titres)  
@@ -18,7 +17,6 @@ En anglais, on se reportera à la [documentation originale de John Gruber](http:
 [Séparateur horizontal](#separateur)  
 [Retours à la ligne](#retours)  
 
-<a name="titres"/>
 ## Titres
 
 Facile, il suffit d'insérer un signe `#` par niveau de titre.
@@ -41,7 +39,6 @@ Le rendu est équivalent à l'utilisation des balises HTML `h1` à `h6` :
 ##### Titre de niveau 5
 ###### Titre de niveau 6
 
-<a name="emphase"/>
 ## Emphase
 
 Rien de plus simple, il vous suffit d'entourer le texte à mettre en emphase avec des signes `*` ou `_` :
@@ -64,8 +61,6 @@ L'emphase combinée mélange les **astérisques et les _traits de soulignement_*
 
 Pour barrer du texte, on entoure le texte avec deux tildes ~~texte barré~~.
 
-
-<a name="listes"/>
 ## Listes
 
 (Dans cet exemple, les espaces de début et de fin sont matérialisés avec des points : ⋅)
@@ -157,7 +152,6 @@ Encore un peu de texte pour montrer que les liens de type référence peuvent se
 [1]: http://slashdot.org
 [Lier le texte même]: http://www.reddit.com
 
-<a name="images"/>
 ## Images
 
 ```markdown
@@ -182,7 +176,6 @@ au format référence :
 
 [logo]: https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Markdown-mark.svg/208px-Markdown-mark.svg.png "Texte 2 du titre du Logo"
 
-<a name="code"/>
 ## Code et coloration syntaxique
 
 Les extraits de code sont supportés nativement en Markdown mais la coloration syntaxique elle ne l'est pas. Toutefois beaucoup de moteurs de rendu (celui de Github et d'autres) offrent un support de la coloration syntaxique. Les langages supportés et les noms de langage à utiliser varient cependant d'un moteur à l'autre.
@@ -228,8 +221,6 @@ Pas de langage indiqué, coloration syntaxique par défaut.
 Insérons néanmoins une <b>balise</b>.
 ```
 
-
-<a name="tableaux"/>
 ## Tableaux
 
 Les tableaux ne font pas partie de la spécification d'origine de Markdown, mais sont souvent supportés en GFM notamment. C'est un moyen simple d'ajouter des tableaux dans votre email en texte brut sans avoir recours à un copier-coller depuis une autre application.
@@ -274,7 +265,6 @@ Markdown | Moins | Joli
 *Toujours* | `affiché` | **correctement**
 1 | 2 | 3
 
-<a name="citations"/>
 ## Citations
 
 ```
@@ -293,7 +283,6 @@ Interruption de la citation.
 
 > Ceci est une très longue ligne de texte qui sera affichée correctement lorsqu'elle reviendra à la ligne. Continuons d'écrire pour être sur que ce soit assez long pour que le texte revienne à la ligne pour tout le monde. Ah et vous pouvez *insérer* de la syntaxe **Markdown**  dans une citation.
 
-<a name="html"/>
 ## Insertion de HTML
 
 Vous pouvez aussi insérer du code HTML dans votre Markdown, et ça devrait plutôt bien marcher.
@@ -316,7 +305,6 @@ Vous pouvez aussi insérer du code HTML dans votre Markdown, et ça devrait plut
   <dd>Cela *ne* marche **pas** bien. Utilisez des <em>balises</em> HTML.</dd>
 </dl>
 
-<a name="separateur"/>
 ## Séparateur horizontal
 
 ```
@@ -349,7 +337,6 @@ ___
 
 Traits de soulignement
 
-<a name="retours"/>
 ## Retours à la ligne
 
 Les comportements diffèrent selon que l'on insérer un ou plusieurs retours chariot. Voyons ce que ça change :
